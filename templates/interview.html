@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interview Question</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main>
+    <header>
+      <div class="logo">Interview AI</div>
+      <h1 class="hero-title">Answer the question</h1>
+      <p class="hero-copy">Topic: <strong>{{ topic.title() }}</strong>. Read the prompt and submit your best response below.</p>
+    </header>
+
+    <section class="glass-card">
+      <article class="card-title">Question</article>
+      <p class="card-copy">{{ question }}</p>
+
+      <form action="/submit" method="post">
+        <input type="hidden" name="question" value="{{ question }}">
+
+        <label for="answer">Your answer</label>
+        <textarea id="answer" name="answer" rows="8" required placeholder="Type your answer here..."></textarea>
+
+        <div class="hero-action">
+          <button class="submit-btn" type="submit">Submit Answer</button>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      Built for polished interview practice with AI feedback.
+    </footer>
+  </main>
+</body>
+</html>

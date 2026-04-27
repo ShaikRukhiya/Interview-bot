@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Interview Bot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main>
+    <header>
+      <div class="logo">Interview AI</div>
+      <h1 class="hero-title">Practice smarter. Interview better.</h1>
+      <p class="hero-copy">Prepare for technical interviews with instant AI feedback. Choose a topic, answer a real interview question, and receive professional guidance in seconds.</p>
+    </header>
+
+    <section class="glass-card">
+      <div class="grid features">
+        <article>
+          <h2 class="card-title">Fast evaluation</h2>
+          <p class="card-copy">Get immediate score, feedback, and improvement tips for every answer.</p>
+        </article>
+        <article>
+          <h2 class="card-title">Modern interface</h2>
+          <p class="card-copy">A polished layout with smooth controls and responsive design for desktop or mobile.</p>
+        </article>
+        <article>
+          <h2 class="card-title">AI-powered learning</h2>
+          <p class="card-copy">Train faster with clear guidance from a smart evaluator.</p>
+        </article>
+      </div>
+
+      <form action="/interview" method="post">
+        <label for="topic">Select a topic</label>
+        <select id="topic" name="topic" required>
+          <option value="python">Python</option>
+          <option value="java">Java</option>
+          <option value="datascience">Data Science</option>
+        </select>
+
+        <div class="hero-action">
+          <button class="button" type="submit">Start Interview</button>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      Built for elegant interview practice with modern UI and instant AI feedback.
+    </footer>
+  </main>
+</body>
+</html>

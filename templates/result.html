@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interview Result</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main>
+    <header>
+      <div class="logo">Interview AI</div>
+      <h1 class="hero-title">Your evaluation is ready</h1>
+      <p class="hero-copy">Review your score, see concise feedback, and learn exactly what to improve next.</p>
+    </header>
+
+    <section class="glass-card">
+      <article>
+        <h2 class="card-title">Score</h2>
+        <p class="card-copy">{{ score }}</p>
+      </article>
+
+      <article>
+        <h2 class="card-title">Feedback</h2>
+        <p class="card-copy">{{ feedback }}</p>
+      </article>
+
+      <article>
+        <h2 class="card-title">Improvement</h2>
+        <p class="card-copy">{{ improvement }}</p>
+      </article>
+
+      <div class="hero-action">
+        <a class="try-again-btn" href="/">Try Another Question</a>
+      </div>
+    </section>
+
+    <footer>
+      Keep practicing to sharpen your confidence and polish your answers.
+    </footer>
+  </main>
+</body>
+</html>
