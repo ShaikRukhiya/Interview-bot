@@ -16,6 +16,10 @@
 
     <section class="glass-card">
       <article>
+        <h2 class="card-title">Question {{ current_question }} of {{ total_questions }}</h2>
+      </article>
+
+      <article>
         <h2 class="card-title">Score</h2>
         <p class="card-copy">{{ score }}</p>
       </article>
@@ -31,7 +35,11 @@
       </article>
 
       <div class="hero-action">
-        <a class="try-again-btn" href="/">Try Another Question</a>
+        {% if is_last %}
+          <a class="try-again-btn" href="/">Finish Interview</a>
+        {% else %}
+          <a class="try-again-btn" href="/interview?topic={{ topic }}&q_index={{ q_index + 1 }}">Next Question</a>
+        {% endif %}
       </div>
     </section>
 

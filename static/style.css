@@ -153,6 +153,14 @@ select {
   background-position: calc(100% - 18px) calc(1em + 2px), calc(100% - 13px) calc(1em + 2px);
   background-size: 8px 8px, 8px 8px;
   background-repeat: no-repeat;
+  background-color: #1a2a5e;
+  border-color: rgba(111, 140, 255, 0.6);
+  color: #eef2ff;
+}
+
+select option {
+  background: #1a2a5e;
+  color: #eef2ff;
 }
 
 input:focus,

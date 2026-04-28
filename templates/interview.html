@@ -15,11 +15,14 @@
     </header>
 
     <section class="glass-card">
-      <article class="card-title">Question</article>
+      <article class="card-title">Question {{ current_question }} of {{ total_questions }}</article>
       <p class="card-copy">{{ question }}</p>
 
       <form action="/submit" method="post">
         <input type="hidden" name="question" value="{{ question }}">
+        <input type="hidden" name="topic" value="{{ topic }}">
+        <input type="hidden" name="q_index" value="{{ q_index }}">
+        <input type="hidden" name="total_questions" value="{{ total_questions }}">
 
         <label for="answer">Your answer</label>
         <textarea id="answer" name="answer" rows="8" required placeholder="Type your answer here..."></textarea>
